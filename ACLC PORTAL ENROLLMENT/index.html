@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enrollment Portal | ACLC College</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="programs.css">
+  <link rel="stylesheet" href="admissions.css">
+  <link rel="stylesheet" href="application.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a href="#" class="brand">
+        <img src="assets/images/branding/Logo.jpg" alt="ACLC College Tacloban City logo">
+        <span>ACLC COLLEGE<small>Tacloban Campus</small></span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <ul id="menu">
+        <li><a href="#">About</a></li>
+        <li class="drop">
+          <button class="drop-btn" aria-expanded="false" aria-controls="programs-menu">Programs <span aria-hidden="true">▾</span></button>
+          <div id="programs-menu" class="drop-menu">
+            <a href="#shs">Senior High School</a>
+            <a href="#tesda-diploma">TESDA Diploma</a>
+            <a href="#college">College</a>
+          </div>
+        </li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#">ACLC Life</a></li>
+        <li><a href="#">Contact</a></li>
+         <li><a href="#track">Track Application</a></li>
+        <li><a href="#admissions" class="apply">Apply now</a></li>
+       
+      </ul>
+    </nav>
+    <input id="search" type="search" placeholder="Type and press Enter" aria-label="Search" hidden>
+    <div class="title">
+      <h1>Enrollment Portal</h1>
+      <p class="crumb"><a href="#">Home</a> » <span>Enrollment Portal</span></p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Enroll at ACLC College Tacloban</h2>
+    <p class="intro">Choose the level you are applying for.</p>
+    <div class="choices">
+      <a class="button" href="#shs">Apply for Senior High School</a>
+      <a class="button" href="#tesda-diploma">Apply for TESDA Diploma</a>
+      <a class="button" href="#college">Apply for College</a>
+    </div>
+    <p id="message" role="status"></p>
+  </main>
+
+  <section id="programs" class="programs" hidden></section>
+
+  <script src="script.js"></script>
+  <script src="programs.js"></script>
+  <script src="admissions.js"></script>
+  <script src="application.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

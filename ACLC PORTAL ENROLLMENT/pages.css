@@ -1,0 +1,5 @@
+.footer { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 28px; padding: 48px max(4%, calc((100% - 1200px) / 2)) 24px; background: #0d1840; color: #dfe3f2; border-top: 5px solid var(--red); line-height: 2; }
+.footer h3 { font: 700 24px "Cormorant Garamond", serif; color: #fff; }
+.footer a { display: block; }
+.footer a:hover { color: #fff; text-decoration: underline; }
+.legal { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.15); padding-top: 16px; font-size: 14px; }

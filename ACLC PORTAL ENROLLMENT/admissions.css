@@ -1,0 +1,16 @@
+.admissions h3 { font: 700 26px "Cormorant Garamond", serif; color: var(--blue); }
+.panel { max-width: 800px; margin: 0 auto; text-align: left; border: 1px solid #dde0ea; border-top: 5px solid var(--red); border-radius: 14px; padding: clamp(18px, 4vw, 36px); box-shadow: 0 12px 30px rgba(22,38,92,.1); }
+.options { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 28px; }
+.options button { font: 500 16px Roboto, sans-serif; padding: 12px 22px; border: 2px solid var(--blue); background: #fff; color: var(--blue); border-radius: 30px; cursor: pointer; transition: .2s; }
+.options button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.checklist { list-style: none; padding: 0; margin-top: 12px; }
+.checklist li { padding: 12px 0; border-bottom: 1px solid #eee; }
+.checklist li::before { content: "✓"; color: var(--red); font-weight: 700; margin-right: 12px; }
+.admissions .section-title { font-size: 34px; margin: 56px 0 22px; }
+.steps { list-style: none; padding: 0; counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 16px; }
+.steps li { counter-increment: step; background: #f1f3f9; border-radius: 12px; padding: 22px 16px; line-height: 1.5; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 42px; height: 42px; margin: 0 auto 12px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 700; }
+.cta { margin-top: 48px; padding: 32px 20px; border-radius: 16px; background: var(--blue); color: #fff; line-height: 1.8; }
+.admissions .cta h3 { color: #fff; }
+.cta .button { border: 0; font: 700 17px Roboto, sans-serif; margin-top: 14px; cursor: pointer; }
+.cta .button:hover { background: var(--orange); }
